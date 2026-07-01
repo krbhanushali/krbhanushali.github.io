@@ -2,16 +2,13 @@
 layout: about
 title: about
 permalink: /
-subtitle: Affiliations. Address. Contacts. Motto. Etc.
+subtitle: 
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic_me.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  more_info: 
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -27,7 +24,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-WIP
+I am an algorithm engineer with 3 years of experience at Analog Devices, specializing in mathematical modelling, optimization, and applied ML for nonlinear dynamical systems. Specifically, I have worked on projects involving system identification, and parameter estimation across physics-based electrochemical, equivalent circuit, lumped thermal, hysteresis, and impedance models for Batteries using insights from identifiability analysis. I have also worked on statistical anomaly detection,  automated model and feature selection via genetic algorithms, digital predistortion, motor control and deep learning based keyword recognition. During my tenure at ADI, I have been the primary author for 4 patent applications, 2 trade secrets, and 5 internal conference presentations, and have also been the recipient of Platinum Individual Impact Awards in 2023 and 2024.
+
+I am currently completing an MS in Applied and Computational Mathematics at the University of Washington and am broadly interested in Mathematical Modelling, Numerical Analysis, Inverse Problems, Dynamical Systems, Uncertainty Quantification, Signal Processing, and Scientific Machine Learning.
 
 <!-- This is correct!
 
