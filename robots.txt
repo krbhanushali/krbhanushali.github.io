@@ -1,7 +1,19 @@
 ---
 permalink: /robots.txt
 ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
 User-agent: *
-Disallow:
+Disallow: /
 
 Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml
