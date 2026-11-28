@@ -24,9 +24,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an algorithm engineer with 3 years of experience at Analog Devices, specializing in mathematical modelling, optimization, and applied ML for nonlinear dynamical systems. Specifically, I have worked on projects involving system identification, and parameter estimation across physics-based electrochemical, equivalent circuit, lumped thermal, hysteresis, and impedance models for Batteries using insights from identifiability analysis. I have also worked on statistical anomaly detection,  automated model and feature selection via genetic algorithms, digital predistortion, motor control and deep learning based keyword recognition. During my tenure at ADI, I have been the primary author for 4 patent applications, 2 trade secrets, and 5 internal conference presentations, and have also been the recipient of Platinum Individual Impact Awards in 2023 and 2024.
+I am an ML engineer at Tesla Energy, specializing in mathematical modelling, optimization, and applied ML for nonlinear dynamical systems.
 
-I am currently completing an MS in Applied and Computational Mathematics at the University of Washington and am broadly interested in Mathematical Modelling, Numerical Analysis, Inverse Problems, Dynamical Systems, Uncertainty Quantification, Signal Processing, and Scientific Machine Learning.
+Before graduate school, I spent 3 years at Analog Devices (ADI), where I worked on system identification and parameter estimation for batteries across physics-based electrochemical, equivalent circuit, lumped thermal, hysteresis, and impedance models, guided by identifiability analysis. I also worked on statistical anomaly detection, automated model and feature selection via genetic algorithms, digital predistortion, motor control, and deep-learning-based keyword recognition. During my tenure there, I was the primary author of 3 pending patents, 3 trade secrets, and 6 internal conference presentations, and received Platinum Individual Impact Awards in 2023 and 2024.
+
+I hold an MS in Applied and Computational Mathematics from the University of Washington and a BTech in Electrical Engineering from IIT Indore. I am broadly interested in mathematical modelling, numerical analysis, inverse problems, dynamical systems, uncertainty quantification, signal processing, and scientific machine learning.
 
 <!-- This is correct!
 
