@@ -18,7 +18,15 @@
   <!-- Body -->
   <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
     <!-- Header -->
-    {% include header.liquid %}
+    {% if site.enable_darkmode %}
+      <div class="theme-toggle-floating">
+        <button id="light-toggle" title="Change theme">
+          <i class="fa-half-sun-moon" id="light-toggle-system"></i>
+          <i class="fa-solid fa-moon" id="light-toggle-dark"></i>
+          <i class="fa-solid fa-sun" id="light-toggle-light"></i>
+        </button>
+      </div>
+    {% endif %}
 
     <!-- Content -->
     <div class="container mt-5" role="main">
