@@ -44,10 +44,10 @@ Machine Learning Intern · April 2021 – July 2021
 ## Education
 
 **University of Washington, Seattle**\
-Master of Science, Applied and Computational Mathematics · GPA 4.0/4.0
+Master of Science, Applied and Computational Mathematics · GPA 4.0/4.0 · September 2025 – June 2026
 
 **Indian Institute of Technology Indore**\
-Bachelor of Technology, Electrical Engineering · GPA 8.44/10
+Bachelor of Technology, Electrical Engineering · GPA 8.44/10 · July 2018 – June 2022
 
 ## Academic projects
 
