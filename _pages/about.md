@@ -32,22 +32,29 @@ I hold an MS in Applied and Computational Mathematics from the University of Was
 
 ## Experience
 
-**Tesla Energy**\
-Machine Learning Engineer · October 2026 – Present
+**Machine Learning Engineer**\
+Tesla Energy\
+_October 2026 – Present_{: .text-muted}
 
-**Analog Devices**\
-Senior Algorithm Engineer · July 2022 – September 2025
+**Senior Algorithm Engineer**\
+Analog Devices\
+_July 2022 – September 2025_{: .text-muted}
 
-**Ciphense Inc**\
-Machine Learning Intern · April 2021 – July 2021
+**Machine Learning Intern**\
+Ciphense Inc\
+_April 2021 – July 2021_{: .text-muted}
 
 ## Education
 
 **University of Washington, Seattle**\
-Master of Science, Applied and Computational Mathematics · GPA 4.0/4.0 · September 2025 – June 2026
+Master of Science, Applied and Computational Mathematics\
+_September 2025 – June 2026_{: .text-muted}\
+Grade: 4.0/4.0
 
 **Indian Institute of Technology Indore**\
-Bachelor of Technology, Electrical Engineering · GPA 8.44/10 · July 2018 – June 2022
+Bachelor of Technology, Electrical Engineering\
+_July 2018 – June 2022_{: .text-muted}\
+Grade: 8.44/10
 
 ## Academic projects
 
@@ -67,6 +74,7 @@ Bachelor of Technology, Electrical Engineering · GPA 8.44/10 · July 2018 – J
 - "Technique for Fast Identification of Interacting Parameters in the Doyle-Fuller-Newman Model for Li-Ion Batteries," R. Singh, **K. Bhanushali**. Analog Devices General Technical Conference, Boston, 2026 (poster, presented by co-author)
 - "Algorithms for Modeling ECM Parameters for Li-Ion Batteries," **K. Bhanushali**, U. Patel, R. Singh. Analog Devices General Technical Conference, Boston, 2025
 - "Deep Learning Based Keyword Recognition," S. Rai, U. Patel, **K. Bhanushali**, V. Anavangot, D. Raghotam, R. Singh. Analog Devices India Technical Conference, Bangalore, 2025
+- "Algorithms for Modeling Hysteresis Voltage in Li-Ion Batteries," **K. Bhanushali**, U. Patel, R. Singh. Analog Devices General Technical Conference, Boston, 2024
 
 ## Awards
 
