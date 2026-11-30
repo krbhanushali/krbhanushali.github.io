@@ -56,13 +56,6 @@ Bachelor of Technology, Electrical Engineering\
 _July 2018 – June 2022_{: .text-muted}\
 Grade: 8.44/10
 
-## Academic projects
-
-- Dynamical Low-Rank Approximations for Inverse Problems
-- Design and Optimization of a MIMO Antenna for Cognitive Radio Applications
-- Time Series Classification in Resource-Constrained Environments
-- Adversarial Attack on Lip Reading Models
-
 ## Patents
 
 - "ML Autoselector for Model, Feature and Frequency Optimization for Battery Core Temperature Estimation," **K. Bhanushali**, N. Joshi, R. Singh (Patent Pending)
@@ -71,10 +64,17 @@ Grade: 8.44/10
 
 ## Selected talks
 
-- "Technique for Fast Identification of Interacting Parameters in the Doyle-Fuller-Newman Model for Li-Ion Batteries," R. Singh, **K. Bhanushali**. Analog Devices General Technical Conference, Boston, 2026 (poster, presented by co-author)
-- "Algorithms for Modeling ECM Parameters for Li-Ion Batteries," **K. Bhanushali**, U. Patel, R. Singh. Analog Devices General Technical Conference, Boston, 2025
-- "Deep Learning Based Keyword Recognition," S. Rai, U. Patel, **K. Bhanushali**, V. Anavangot, D. Raghotam, R. Singh. Analog Devices India Technical Conference, Bangalore, 2025
-- "Algorithms for Modeling Hysteresis Voltage in Li-Ion Batteries," **K. Bhanushali**, U. Patel, R. Singh. Analog Devices General Technical Conference, Boston, 2024
+- "Technique for Fast Identification of Interacting Parameters in the Doyle-Fuller-Newman Model for Li-Ion Batteries," R. Singh, **K. Bhanushali**. Analog Devices General Technical Conference, Boston, 2026 (poster)
+- "Algorithms for Modeling ECM Parameters for Li-Ion Batteries," **K. Bhanushali**, U. Patel, R. Singh. Analog Devices General Technical Conference, Boston, 2025 (paper)
+- "Deep Learning Based Keyword Recognition," S. Rai, U. Patel, **K. Bhanushali**, V. Anavangot, D. Raghotam, R. Singh. Analog Devices India Technical Conference, Bangalore, 2025 (paper)
+- "Algorithms for Modeling Hysteresis Voltage in Li-Ion Batteries," **K. Bhanushali**, U. Patel, R. Singh. Analog Devices General Technical Conference, Boston, 2024 (poster)
+
+## Academic projects
+
+- Dynamical Low-Rank Approximations for Inverse Problems
+- Design and Optimization of a MIMO Antenna for Cognitive Radio Applications
+- Time Series Classification in Resource-Constrained Environments
+- Adversarial Attack on Lip Reading Models
 
 ## Awards
 
